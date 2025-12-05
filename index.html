@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+    <title>  Aishakashif | Front-End Developer</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <!-- <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    /> -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+<!-- <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"> -->
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32 (1).png">
+<!-- <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+ <link rel="manifest" href="/site.webmanifest"> -->
+
+
+
+     <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- our css file -->
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./logo/favicon-32x32.png">
+
+
+  
+
+
+
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="#">Travel<span style="color: var(--primary-color);">Trove</span></a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#skills">Skills</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#projects">Projects</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#services">services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#testimonials">Testimonials</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 hero-content fade-in">
+            <h1 class="hero-heading">
+              Hi, I'm Aishakashif
+            </h1>
+            <h2 class="hero-heading">
+             A TRAVELER & CONTANT CREATER
+            </h2>
+            <p class="hero-subheading">
+              I capture unforgettable moments, create engaging travel stories, and help brands connect with global audiences.
+            </p>
+            <a href="#projects" class="btn btn-primary btn-lg">View My Work</a>
+          </div>
+
+          <div class="col-lg-6 text-center fade-in">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGmI2BiqOUz8rbInyRRr8JH7q55KtRFB_V8Q&s"
+              alt="Profile Image"
+              class="img-fluid rounded-circle"
+              style="
+               width: 500px;
+
+    " 
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="row">
+          <div class="col-lg-6">
+            <img
+              src="data:image/jpeg;base64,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"
+              alt="About Me"
+              class="img-fluid about-img"
+              style="width: 765px;"
+            />
+          </div>
+          <div class="col-lg-6 adjust">
+            <h3 class="mb-4">My Creative Journey</h3>
+            <p class="about-para">
+       I’m a passionate traveler, photographer, and digital creator who loves exploring new cultures, landscapes, and experiences.
+            </p>
+            <p class="about-para">
+            My goal is to turn my journeys into meaningful visual stories that inspire others to travel and discover the world.
+            </p>
+            <p class="about-para">
+           Over the years, I’ve documented my adventures across cities, mountains, beaches, and local communities—sharing real experiences that connect with people.
+            </p>
+            <div class="mt-4">
+              <a href="#" class="btn btn-primary me-3">Download CV</a>
+              <a href="#contact" class="btn btn-outline-primary" style="color:#899b66;border:1px solid #899b66;">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Travel Photography</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 95%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Cinematic Videography</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Content Creation</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Storytelling</span>
+                <span>98%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 98%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Editing (Photo & Video)</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Travel Blogging</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects" style="background-color: var(-success-color);">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="card project-card">
+              <img
+                src="https://images.pexels.com/photos/18266098/pexels-photo-18266098.jpeg"
+                class="card-img-top project-img"
+                alt="Project 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Travel Photography</h5>
+                <p class="card-text">
+                 A collection of my best shots capturing nature, culture, architecture, and people during <br> my travels.
+                </p>
+                <a href="#" class="btn btn-sm btn-primary">View Project</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card project-card">
+              <img
+                src="https://images.pexels.com/photos/4442096/pexels-photo-4442096.jpeg"
+                class="card-img-top project-img"
+                alt="Project 2"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Travel Videos & Reels</h5>
+                <p class="card-text">
+                Experience the world through my travel videos and reels—capturing cities, landscapes, and unforgettable adventures in every frame.
+                </p>
+                <a href="#" class="btn btn-sm btn-primary">View Project</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card project-card">
+              <img
+                src="https://images.pexels.com/photos/13871100/pexels-photo-13871100.jpeg"
+                class="card-img-top project-img"
+                alt="Project 3"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destination Guides</h5>
+                <p class="card-text">
+                 Short cinematic videos showcasing destinations, food, and local <br>experiences
+                </p>
+                <a href="#" class="btn btn-sm btn-primary">View Project</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- services section -->
+
+    <section id="services" class="services" style="background-color:#f8f9fa;">
+      <div class="container">
+        <h2 class="section-title">My services</h2>
+        <div class="row services">
+          <div class="col-lg-4">
+ <div class="card h-100 border-0 shadow-sm" style="width: 23rem;">
+          <div class="card-body text-center">
+            <div class="mb-3">
+              <i class="bi bi-map fs-1 text-success"></i>
+            </div>
+            <h5 class="card-title fw-bold">Travel Planning & Itineraries</h5>
+            <p class="card-text">Personalized travel plans to make every journey seamless and unforgettable.</p>
+          </div>
+        </div>
+          </div>
+          <div class="col-lg-4">
+         <div class="card" style="width: 23rem; border: none;">
+ <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body text-center">
+            <div class="mb-3">
+              <i class="bi bi-camera fs-1 text-success"></i>
+            </div>
+            <h5 class="card-title fw-bold">Photography & Videography</h5>
+            <p class="card-text">Professional travel photography and videography to capture your adventures beautifully.</p>
+          </div>
+        </div>
+</div>
+          </div>
+          <div class="col-lg-4">
+         <div class="card" style="width: 23rem;border: none;">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body text-center">
+            <div class="mb-3">
+              <i class="bi bi-pencil-square fs-1 text-success"></i>
+            </div>
+            <h5 class="card-title fw-bold">Travel Blogging & Content Creation</h5>
+            <p class="card-text">Authentic travel content for blogs, social media, and reels that inspire <br>wanderlust.</p>
+          </div>
+        </div>
+</div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonial-section">
+      <div class="container">
+        <h2 class="section-title text-white">Client Testimonials</h2>
+        <div
+          id="testimonialCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="testimonial-card text-center">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRatJQUNnyOR0QEdSBP19ZFXCh4QNCKMODf9A&s"
+                  alt="Client 1"
+                  class="testimonial-img mb-3"
+                />
+                <h5>ban alix</h5>
+                <p class="fst-italic">
+                  “Aisha’s photography perfectly captured the soul of our resort. Highly recommended!”
+                </p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="testimonial-card text-center">
+                <img
+                  src="data:image/jpeg;base64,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"
+                  alt="Client 2"
+                  class="testimonial-img mb-3"
+                />
+                <h5>Sarah Johnson</h5>
+                <p class="fst-italic">
+                 “Her reels boosted our campaign engagement by 4x. Amazing content!”
+                </p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="testimonial-card text-center">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMOKffjWfEZXxDwIpy5-ijUpJdTUqR1YT-oQ&s"
+                  alt="Client 3"
+                  class="testimonial-img mb-3"
+                />
+                <h5>Aria lila</h5>
+                <p class="fst-italic">
+                 “Aisha’s storytelling brings destinations to life. Her travel guide for our campaign was detailed, engaging, and truly helpful.”
+                </p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="row">
+          <div class="col-lg-6 mx-auto">
+            <form class="contact-form">
+              <div class="row">
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+              </div>
+              <input type="text" class="form-control" placeholder="Subject" />
+              <textarea
+                class="form-control"
+                rows="5"
+                placeholder="Your Message"
+                required
+              ></textarea>
+              <button type="submit" class="btn btn-primary w-100">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Travel<span style="color: #899b66;">Trove</span></h5>
+            <p>Front-End Developer creating beautiful, functional websites</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <div class="social-links">
+              <a href="https://github.com/Aishakashif93" target="_blank"
+                ><i class="bi bi-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/mnomanansari/"
+                target="_blank"
+                ><i class="bi bi-linkedin"></i
+              ></a>
+              <a href="https://x.com/"><i class="bi bi-twitter"></i></a>
+              <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a>
+              <a href="https://dribbble.com/"><i class="bi bi-dribbble"></i></a>
+
+
+            </div>
+          </div>
+        </div>
+        <hr class="mt-4 mb-4" style="border-color: rgba(255, 255, 255, 0.1)" />
+
+        <div class="row">
+          <div class="col-md-6">
+            <p class="mb-0">&copy; 2025 Aishakashif. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" class="text-light me-3">Privacy Policy</a>
+            <a href="#" class="text-light">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+
+
+
+    <!-- Bootstrap & JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
